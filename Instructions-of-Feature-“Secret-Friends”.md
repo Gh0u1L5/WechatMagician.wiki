@@ -16,6 +16,6 @@ Notice: The "nickname" is __not__ the same as "alias", "alias" is the name __you
 
 ## How to Find Them?
 
-1. In the Main UI of Wechat, click the "Search" button near the upper-right corner, enter command "#unhide nickname#" and then enter the correct password.
-2. In the Main UI of Wechat, click the "Search" button near the upper-right corner, enter command "#unhide all#" and then enter the correct password.
-3. Turn off the "Secret Friends" feature to temporarily recover the hidden friends.
+1. In the Main UI of Wechat, click the "Search" button near the upper-right corner, enter command "#unhide nickname#" and then enter the correct password. This will recover this specific hidden friend.
+2. In the Main UI of Wechat, click the "Search" button near the upper-right corner, enter command "#unhide all#" and then enter the correct password. This will recover all the hidden friends.
+3. Turn off the "Secret Friends" feature in Settings to temporarily recover all the hidden friends.
