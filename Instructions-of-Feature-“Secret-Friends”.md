@@ -1,21 +1,21 @@
 ## Introduction
-“微信密友”功能能够将微信中选定的好友隐藏起来，隐藏后
-* 该好友发布的朋友圈仍然可见。
-* 对话列表、好友列表里无法找到该好友。
-* 无论通过何种方式尝试打开该好友的聊天窗口，都会提示“用户不存在”。
+Feature "Secret Friends" allow you to hide specific friends, after hiding them, 
+* Their moments are still visible to you.
+* They will disappear from your contact list or conversation list.
+* You cannot open their chatting windows any more. (You will see a toast says "user not found")
 
-该功能默认不开启，需要在设置界面手动打开并设置一个密码。
+This feature is not enabled by default, you need to turn on it manually and set a initial password.
 
 ## How to Hide Them?
 
-1. 在对话列表长按与该好友的对话，弹出菜单后点击“隐藏好友”
-2. 在好友列表长按该好友，弹出菜单后点击“隐藏好友”
-3. 在微信主界面点击右上角的“搜索”图标，在搜索栏输入“#hide 昵称#”，即可隐藏该好友。
+1. In the conversation list, long press the conversation of a friend, then click "Hide This Friend" in the popup menu.
+2. In the contact list, long press a friend, then click "Hide This Friend" in the popup menu.
+3. In the Main UI of Wechat, click the "Search" button near the upper-right corner, then enter command "#hide nickname#".
 
-注意，昵称并不是备注名，备注名是 __你设定给好友__ 的名字，用户名是 __好友给自己设定__ 的原名。
+Notice: The "nickname" is __not__ the same as "alias", "alias" is the name __you set__ for your friends, "nickname" is the original name __your friends set__ for themselves.
 
 ## How to Find Them?
 
-1. 在微信主界面点击右上角的“搜索”图标，在弹出的搜索界面输入“#unhide 昵称#”，输入正确的密码，验证通过即可还原该好友。
-2. 在微信主界面点击右上角的“搜索”图标，在弹出的搜索界面输入“#unhide all#”，输入正确的密码，验证通过即可还原所有隐藏好友。
-3. 在微信巫师设置界面关闭“微信密友”功能，输入正确的密码，验证通过即可暂时关闭该功能。但是重新打开该功能后，一旦重启微信或刷新列表，好友仍会被隐藏。
+1. In the Main UI of Wechat, click the "Search" button near the upper-right corner, enter command "#unhide nickname#" and then enter the correct password.
+2. In the Main UI of Wechat, click the "Search" button near the upper-right corner, enter command "#unhide all#" and then enter the correct password.
+3. Turn off the "Secret Friends" feature to temporarily recover the hidden friends.
