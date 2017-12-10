@@ -1,6 +1,6 @@
 ## Introduction
 
-WechatMagician is a fancy Xposed module designed for Chinese social media application Wechat, to help the users get the ultimate control of their messages and moments. Currently this module supports WeChat version up to 6.5.16. It has implemented following features:
+WechatMagician is a fancy Xposed module designed for Chinese social media application Wechat, to help the users get the ultimate control of their messages and moments. Currently this module supports WeChat version up to 6.5.22. It has implemented following features:
 1. Prevent friends from recalling messages (with customizable notification).
 2. Prevent friends from deleting moments or comments.
 3. Allow user to set the limit on number of photos to send (default value is 1000).
